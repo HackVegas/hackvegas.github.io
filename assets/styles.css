@@ -1,0 +1,96 @@
+:root {
+  color-scheme: dark;
+  font-family: Anybody, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100svh;
+  margin: 0;
+  background: #17130f;
+  color: #f4efe4;
+}
+
+main {
+  width: min(100% - 32px, 560px);
+  margin-inline: auto;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(3.5rem, 12vw, 6.8rem);
+  font-variation-settings: "wdth" 112;
+  font-weight: 590;
+  line-height: 0.95;
+  letter-spacing: 0;
+}
+
+.line {
+  max-width: 30rem;
+  margin: 1.25rem 0 0;
+  color: #d8d0c2;
+  font-size: clamp(1.1rem, 2.4vw, 1.55rem);
+  font-variation-settings: "wdth" 92;
+  font-weight: 460;
+  line-height: 1.2;
+}
+
+.note {
+  margin: 1.6rem 0 0;
+  color: #b79b5a;
+  font-size: 1rem;
+  font-variation-settings: "wdth" 90;
+  font-weight: 520;
+}
+
+.contact {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  margin-top: 2rem;
+  padding: 0 1rem;
+  border: 1px solid #5a5348;
+  color: #f4efe4;
+  font-size: 0.95rem;
+  font-variation-settings: "wdth" 92;
+  font-weight: 520;
+  text-decoration: none;
+}
+
+.contact:hover {
+  border-color: #b79b5a;
+}
+
+.contact:focus-visible {
+  outline: 2px solid #b79b5a;
+  outline-offset: 4px;
+}
+
+@media (min-width: 600px) {
+  main {
+    width: min(100% - 64px, 640px);
+  }
+}
+
+@media (min-width: 840px) {
+  main {
+    width: min(100% - 96px, 720px);
+  }
+}
+
+@media (max-width: 599px) {
+  h1 {
+    font-size: clamp(3rem, 12.5vw, 3.75rem);
+    font-variation-settings: "wdth" 96;
+  }
+}
